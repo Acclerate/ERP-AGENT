@@ -38,5 +38,6 @@ src/download/
 # ============ IDE / 系统 ============
 .vscode/
 .idea/
+.openidea/
 .DS_Store
 Thumbs.db
