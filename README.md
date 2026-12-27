@@ -620,7 +620,6 @@ docker build -f Dockerfile.sandbox -t erp-sandbox-runtime:latest .
 ## 相关文档
 
 - [后端开发指南](./PYTHON_BACKEND_GUIDE.md)
-- [项目面试准备（简历 + 高频问答）](./docs/项目面试准备.md)
 - [K8s 部署说明](./k8s/README.md)
 
 ---
